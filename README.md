@@ -14,27 +14,39 @@ I am particularly interested in how AI can help people navigate complex evidence
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="33.3%" align="center" valign="top">
 
 ### 🧭 Impact Compass
 
 <a href="https://impactcompass.joannestocks.com">
-<img src="Images/ImpactCompass_Homepage.png" width="100%">
+<img src="Images/ImpactCompass_Homepage.png" width="260" height="150">
 </a>
 
 AI-powered research-to-policy discovery platform exploring how retrieval systems, semantic search, and large language models can help connect academic evidence with policy and societal impact.
 
 </td>
 
-<td width="50%" align="center">
+<td width="33.3%" align="center" valign="top">
 
 ### 🍞 Breadcrumbs
 
 <a href="https://breadcrumbs.joannestocks.com">
-<img src="Images/Breadcrumbs_Landing_Page.png" width="100%">
+<img src="Images/Breadcrumbs_Landing_Page.png" width="260" height="150">
 </a>
 
 Privacy-first digital check-in system that creates temporary evidence trails and only releases information when a user fails to return as expected.
+
+</td>
+
+<td width="33.3%" align="center" valign="top">
+
+### 🏟️ Stadium
+
+<a href="https://stadium.joannestocks.com">
+<img src="https://raw.githubusercontent.com/JoanneStocks/stadium/main/assets/dashboard-top.png" width="260" height="150">
+</a>
+
+Interactive fan intelligence and decision-support dashboard exploring supporter segmentation, retention and cross-sport pathways, and privacy-first data governance.
 
 </td>
 </tr>
@@ -64,6 +76,23 @@ The repository explores how retrieval systems, semantic search, large language m
 
 https://github.com/JoanneStocks/impact-compass-open
 
+### 🏟️ stadium
+
+Interactive fan intelligence and supporter analytics prototype showcasing audience segmentation, commercial and engagement decision briefs, cross-sport pathways, and UK GDPR consent governance.
+
+**Topics**
+
+- Fan Intelligence
+- Audience Segmentation
+- Decision Support
+- Data Visualisation
+- UK GDPR
+- Applied Analytics
+
+🔗 Repository:
+
+https://github.com/JoanneStocks/stadium
+
 ---
 
 ## Open Source Roadmap
@@ -80,6 +109,12 @@ The full production platform remains private while evaluation and user testing a
 Breadcrumbs is an active development project exploring privacy-first digital check-ins, structured evidence collection, and AI-assisted context capture.
 
 The long-term aim is to make self-hosted deployment possible so individuals and organisations can operate Breadcrumbs under their own control.
+
+### Stadium
+
+Stadium is an interactive prototype and decision-support dashboard demonstrating how supporter, engagement, and pathway data can be brought together with privacy-by-design controls.
+
+The live demo and repository are available for exploration and ongoing refinement.
 
 ---
 
