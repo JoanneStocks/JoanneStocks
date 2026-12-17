@@ -34,7 +34,7 @@ AI-powered research-to-policy discovery platform exploring how retrieval systems
 <img src="Images/Breadcrumbs_Landing_Page.png" width="260" height="150">
 </a>
 
-Privacy-first digital check-in system that creates temporary evidence trails and only releases information when a user fails to return as expected.
+Privacy-first digital check-in system that creates temporary evidence trails and only releases information when a user fails to return as expected. *(Invite-only preview — explore the [showcase](https://github.com/JoanneStocks/breadcrumbs-showcase), [walkthrough](https://breadcrumbs.joannestocks.com/about), or [demo dossier](https://breadcrumbs.joannestocks.com/dossier/demo).)*
 
 </td>
 
@@ -54,7 +54,7 @@ Interactive fan intelligence and decision-support dashboard exploring supporter 
 
 ---
 
-## Featured Repository
+## Featured Repositories
 
 ### 🧭 impact-compass-open
 
@@ -75,6 +75,26 @@ The repository explores how retrieval systems, semantic search, large language m
 🔗 Repository:
 
 https://github.com/JoanneStocks/impact-compass-open
+
+### 🍞 breadcrumbs-showcase
+
+Public overview, architecture summary, and sanitised screenshots for Breadcrumbs, a privacy-first personal safety web app.
+
+Explores intentional check-ins, zero passive tracking, offline queueing, and dead-man's-switch dossier release. The full source code remains private while testing is ongoing; visitors can explore the [About & Walkthrough](https://breadcrumbs.joannestocks.com/about) and [public demo dossier](https://breadcrumbs.joannestocks.com/dossier/demo) without signing in.
+
+**Topics**
+
+- Privacy-First Design
+- Personal Safety
+- Offline-First Web Apps
+- Zero Passive Tracking
+- Evidence Dossier
+- Human-Centred AI
+- TypeScript & React
+
+🔗 Repository:
+
+https://github.com/JoanneStocks/breadcrumbs-showcase
 
 ### 🏟️ stadium
 
@@ -102,13 +122,13 @@ https://github.com/JoanneStocks/stadium
 The public repository currently focuses on architecture, technical documentation, and implementation approaches.
 
 The live platform continues to evolve through ongoing evaluation, experimentation, and user feedback.
-The full production platform remains private while evaluation and user testing are ongoing. 
+The full production platform remains private while evaluation and user testing are ongoing.
 
 ### Breadcrumbs
 
 Breadcrumbs is an active development project exploring privacy-first digital check-ins, structured evidence collection, and AI-assisted context capture.
 
-The long-term aim is to make self-hosted deployment possible so individuals and organisations can operate Breadcrumbs under their own control.
+The live app is currently an invite-only preview limited to pre-registered email addresses while testing continues. Public overview and screenshots are available in [breadcrumbs-showcase](https://github.com/JoanneStocks/breadcrumbs-showcase), with a [walkthrough](https://breadcrumbs.joannestocks.com/about) and [demo dossier](https://breadcrumbs.joannestocks.com/dossier/demo) open to explore. The long-term aim is to make self-hosted deployment possible so individuals and organisations can operate Breadcrumbs under their own control.
 
 ### Stadium
 
